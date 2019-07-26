@@ -1,7 +1,7 @@
-#Welcome to the digital-logic-design-iiith wiki!
+# Welcome to the digital-logic-design-iiith wiki!
 
 
-##Embed your circuit
+## Embed your circuit
 
 Ctrl+Click(Mac:command+Click) on your circuit and copy a circuit data.
 Then paste it into template below.
